@@ -1,4 +1,4 @@
-[Mutt](https://en.wikipedia.org/wiki/Mutt_(email_client)) текстовый почтовый клиент. Позволяет принимать (POP3, IMAP и т.д.) просматривать почтовые сообщения. По умолчании сомастоятельно не может отправлять почту, полагаясь в этом на [sendmail](https://en.wikipedia.org/wiki/Sendmail). В отдельной заметке скомпилируем mutt с ключом _--enable-smtp_ и попробуем его отправлять почту самостоятельно.  
+[Mutt](https://en.wikipedia.org/wiki/Mutt_(email_client)) текстовый почтовый клиент. Позволяет принимать (POP3, IMAP и т.д.) просматривать почтовые сообщения. По умолчании самостоятельно не может отправлять почту, полагаясь в этом на [sendmail](https://en.wikipedia.org/wiki/Sendmail). В отдельной заметке скомпилируем mutt с ключом _--enable-smtp_ и попробуем его отправлять почту самостоятельно.  
 [msmtp](https://en.wikipedia.org/wiki/Msmtp) - smtp клиент. Его будем использовать для отправки почты.  
 
 Устанавливаем необходимый софт:  
@@ -65,9 +65,36 @@ msmtp: server message: 554 5.7.1 Message rejected under suspicion of SPAM; https
 ````
 достаточно отправить письмо через родной веб-интерфейс Яндекс-а на этот адрес.
 Для отправки Простых сообщений можнос использовать msmtp, но если надо допустим отправить письмо с вложением тут нужно сформировать письмо 
-по стандарту [MIME](https://en.wikipedia.org/wiki/MIME), чего msmtp не может. Для этого будем использовать mutt.
+по стандарту [MIME](https://en.wikipedia.org/wiki/MIME), чего msmtp не может. Для этого будем использовать mutt.  
+
+Отредактируем файл ~/.mutt/muttrc
+````bash
+nano -b ~/.mutt/muttrc
+````
+содержимое:
+````
+source ~/.mutt/set
+````  
+Затем ~/.mutt/set  
+
+```` bash
+nano -b ~/.mutt/set
+````  
+Содержимое:  
+```
+set sendmail="/usr/bin/msmtp"
+set use_from=yes
+set from="{{user}}@yandex.ru"
+```
+Теперь можно отправлять письма:  
+
+````bash
+echo "Текст письма" | mutt -s `hostname`  user@example.com
+echo "Текст письма" | mutt -e 'set realname=`hostname`' -s `hostname`  user@example.com
+````
 
 
+---
 
 
 
