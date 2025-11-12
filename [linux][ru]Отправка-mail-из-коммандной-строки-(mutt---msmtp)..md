@@ -2,4 +2,11 @@
 [msmtp](https://en.wikipedia.org/wiki/Msmtp) - smtp клиент. Его будем использовать для отправки почты.  
 
 Устанавливаем необходимый софт:  
-`apt install mutt msmtp`
+````bash
+apt install mutt msmtp
+````  
+
+Создаем необходимые папки и файлы конфигурации  
+```bash
+mkdir ~/.mutt &&  touch ~/.mutt/muttrc ~/.mutt/set touch /etc/msmtprc
+````
