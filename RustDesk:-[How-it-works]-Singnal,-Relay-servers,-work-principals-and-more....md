@@ -20,10 +20,10 @@ The Relay Server, or hbbr, serves as a fallback "middleman" when a direct connec
 ### Key Differences & Port Requirements  
 
 Both services are typically installed together but operate on different ports.   
-Service | Executable | Purpose | Common | Ports (TCP/UDP)
+|Service | Executable | Purpose | Common | Ports (TCP/UDP)
 | --- | --- | --- | --- |
-Signal | hbbs | ID registration, discovery, and direct connection setup. | 21115 (TCP), 21116 (TCP/UDP), 21118 (TCP)
-Relay | hbbr | Proxies traffic when direct connection fails. | 21117 (TCP), 21119 (TCP)
+|Signal | hbbs | ID registration, discovery, and direct connection setup. | 21115 (TCP), 21116 (TCP/UDP), 21118 (TCP)
+|Relay | hbbr | Proxies traffic when direct connection fails. | 21117 (TCP), 21119 (TCP)
 
 
 
