@@ -1,6 +1,7 @@
 RustDesk relies on two core backend services:  
 the **Signal Server (hbbs**) and   
-the **Relay Server (hbbr)** — to facilitate remote desktop connections across different network environments.  
+the **Relay Server (hbbr)**  
+to facilitate remote desktop connections across different network environments.  
 
 1. Signal Server (hbbs)
 The Signal Server, or hbbs (RustDesk ID/Rendezvous server), acts as the primary "address book" and coordinator for your clients. 
