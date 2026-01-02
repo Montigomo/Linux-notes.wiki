@@ -10,6 +10,6 @@ The Signal Server, or **hbbs **(RustDesk ID/Rendezvous server), acts as the prim
 ### Relay Server (hbbr)
 The Relay Server, or hbbr, serves as a fallback "middleman" when a direct connection is impossible.  
 
-* Intermediary Role: If firewalls or strict NAT (Network Address Translation) settings prevent Client A and Client B from talking directly, they both establish outbound connections to the relay server.
-* Traffic Proxy: The relay server receives encrypted data from one client and forwards it to the other. In this scenario, all session traffic (screen updates, mouse/keyboard inputs) passes through the relay server.
-* Performance: Because traffic must travel to the server and back, relayed connections may have slightly higher latency than direct P2P connections, depending on the server's proximity. 
+* **Intermediary Role:** If firewalls or strict NAT (Network Address Translation) settings prevent Client A and Client B from talking directly, they both establish outbound connections to the relay server.
+* **Traffic Proxy:** The relay server receives encrypted data from one client and forwards it to the other. In this scenario, all session traffic (screen updates, mouse/keyboard inputs) passes through the relay server.
+* **Performance:** Because traffic must travel to the server and back, relayed connections may have slightly higher latency than direct P2P connections, depending on the server's proximity. 
