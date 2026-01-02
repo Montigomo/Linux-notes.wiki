@@ -25,11 +25,13 @@ Both services are typically installed together but operate on different ports.
 | **Signal**| hbbs | ID registration, discovery, and direct connection setup. | 21115 (TCP), 21116 (TCP/UDP), 21118 (TCP) |
 | **Relay**| hbbr | Proxies traffic when direct connection fails. | 21117 (TCP), 21119 (TCP) |
 
-Summary of Workflow
-Start: Both clients register their IDs with the Signal Server (hbbs).
-Request: Client A requests a connection to Client B via the Signal Server.
-Attempt: The Signal Server tries to "hole punch" a direct path between A and B.
-Fallback: If direct path fails, the Signal Server tells both clients to meet at the Relay Server (hbbr) to exchange data. 
+### Summary of Workflow  
+
+1 Start: Both clients register their IDs with the Signal Server (hbbs).
+2 Request: Client A requests a connection to Client B via the Signal Server.
+3 Attempt: The Signal Server tries to "hole punch" a direct path between A and B.
+4 Fallback: If direct path fails, the Signal Server tells both clients to meet at the Relay Server (hbbr) to exchange data. 
+
 For self-hosting, you can find the latest setup guides on the [official RustDesk Documentation](https://rustdesk.com/docs/en/self-host/).
 
 
