@@ -1,5 +1,6 @@
 [How does RustDesk work?](https://github.com/rustdesk/rustdesk/wiki/How-does-RustDesk-work%3F)
 
+[Google AI answer]  
 RustDesk relies on two core backend services - the **Signal Server (hbbs**) and the **Relay Server (hbbr)** - to facilitate remote desktop connections across different network environments.  
 
 ### Signal Server (hbbs)  
