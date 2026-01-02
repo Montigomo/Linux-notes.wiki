@@ -1,7 +1,8 @@
 RustDesk relies on two core backend services - the **Signal Server (hbbs**) and the **Relay Server (hbbr)** - to facilitate remote desktop connections across different network environments.  
 
-1. Signal Server (hbbs)
+1. ### Signal Server (hbbs)  
 The Signal Server, or **hbbs **(RustDesk ID/Rendezvous server), acts as the primary "address book" and coordinator for your clients.  
+
 * Registration: Every RustDesk client constantly pings the signal server to report its current IP address and port, ensuring it can be located by other devices.
 * Connection Discovery: When Client A tries to connect to Client B, it asks the signal server for Client B's location.
 * Hole Punching: The signal server first attempts to facilitate a direct peer-to-peer (P2P) connection between the two devices using a technique called "hole punching". If successful, the signal server's job is done for that session, and data flows directly between the devices, minimizing latency. 
