@@ -19,6 +19,26 @@ Then generate keys for all endpoints:
 ```
 wg genkey | tee /dev/tty | wg pubkey
 ```
+About firewall. Type 
+```
+iptables -S
+```
+if you will see 
+```
+-P FORWARD ACCEPT
+```
+all good 
+but if you will see
+```
+-P FORWARD DROP
+```
+you should enter command
+```
+iptables -P FORWARD ACCEPT
+or
+iptables -A FORWARD -i wg01 -o wg01 -j ACCEPT
+```
+for allowing packets walk between wireguard peers.  
 
 ### 02. Config wireguard interface.  
 Below example of wg01 (/etc/wireguard/wg01.conf) interface:
