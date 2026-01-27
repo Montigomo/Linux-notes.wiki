@@ -55,8 +55,7 @@ wg show wg01
 ```
 
 #### 03. Config **kee01.net** gateway.  
-We will use web interface.  
-First check is Wireguard component is unstalled or not.  
+We will use web interface. First check is Wireguard component is unstalled or not.  
 Navigate to **[Management/System settings]** click on **[Component options]** and check if in section **[Network options]** checked (and installed) option **[WireGuard VPN]** . If not check it and install the component.  
 
 Navigate to  [Internet/Other Connections]. In the section WireGuard click [Add connection].  And set it content as bellow and after press [Save] :
