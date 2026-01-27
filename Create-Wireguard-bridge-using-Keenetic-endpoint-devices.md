@@ -84,7 +84,7 @@ Where:
 #### 04. Config **kee02.net** gateway. 
 Everything is the same as in point 03 exсept:
 - 01 - kee02.net wg private key - iMoAM9/P0WEb06FcfEJ61lhQMNwfGraROCOrsU4fKm8=
-- 02 - kee02.net wgBridgeIp address - 10.1.11.20/24
+- 02 - kee02.net wgBridgeIp address - 10.1.21.20/24
 - 03 - wg01 vps interface public key - the same
 - 04 - wg01 endpoit ip:port - the same   
 - 05 - wg01 bridge ip range (ip/mask) - the same   
