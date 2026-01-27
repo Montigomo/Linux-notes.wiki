@@ -58,9 +58,15 @@ wg show wg01
 We will use web interface. First check is Wireguard component is unstalled or not.  
 Navigate to **[Management/System settings]** click on **[Component options]** and check if in section **[Network options]** checked (and installed) option **[WireGuard VPN]** . If not check it and install the component.  
 
-Navigate to  [Internet/Other Connections]. In the section WireGuard click [Add connection].  And set it content as bellow and after press [Save] :
+Navigate to  **[Internet/Other Connections]**. In the section WireGuard click **[Add connection]**.  And set it content as bellow and after press **[Save]** :
 <p align="center">
 <a href="https://github.com/Montigomo/Linux-notes/blob/main/images/a_keenet01_wg_info.png"><img src="https://github.com/Montigomo/Linux-notes/blob/main/images/a_keenet01_wg_info.png" width="300"></a>  
+</p>
+
+
+Then add a route on kee01.net gateway. and press [Save]
+<p align="center">
+<a href="https://github.com/Montigomo/Linux-notes/blob/main/images/a_keenet01_route.png"><img src="https://github.com/Montigomo/Linux-notes/blob/main/images/a_keenet01_route.png" width="300"></a>  
 </p>
 Where:
 
@@ -70,8 +76,7 @@ Where:
 - 04 - wg01 endpoit ip:port   
 - 05 - wg01 bridge ip range (ip/mask)  
 - 06 - kee02.net ip range  (ip/mask) for routing through bridge.  
+- 07 - kee02.net ip for route.
 
-Then add a route on kee01.net gateway. and press [Save]
-<p align="center">
-<a href="https://github.com/Montigomo/Linux-notes/blob/main/images/a_keenet01_route.png"><img src="https://github.com/Montigomo/Linux-notes/blob/main/images/a_keenet01_route.png" width="300"></a>  
-</p>
+
+#### 03. Config **kee01.net** gateway. 
