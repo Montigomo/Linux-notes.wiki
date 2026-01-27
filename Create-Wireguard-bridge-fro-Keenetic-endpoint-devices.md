@@ -2,7 +2,7 @@ Hello.
 Our goal is to create a bridge between two LAN networks in which Keenetic devices will act as routers.
 We need third side server (VPS/VDS/Dedicated on any other). Third server OS will be Debian (I like Debian))).
 
-| Network| IPAddr| WG keys | --- |
+| Network| IPAddr| WG keys (first line private, second public) | --- |
 |:--- |:--- |:--- |:--- |
 | **vps**| ---| QKIznABRG3Det7+h1LvBPERCuhowz5lzbUBtCeA4t2U=  FxIm5XZqYpwsfwEhEHQAHmXdy3bc8iW2bhm3hpjslyI= | --- |
 | **kee01**| 192.168.88.0/24| uICsaRKm+hHhdYewodZ2NrtMPaWq/lNVr4OKtC17Z2s=  i/wL3Cm7hpkQ+NlQW/spA1gcyvxkCwfU3Qv75tMj4gw=| --- |
