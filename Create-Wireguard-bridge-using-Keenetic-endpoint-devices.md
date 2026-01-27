@@ -61,7 +61,8 @@ Navigate to  [Internet/Other Connections]. In the section WireGuard click [Add c
 <p align="center">
 <a href="https://github.com/Montigomo/Linux-notes/blob/main/images/a_keenet01_wg_info.png"><img src="https://github.com/Montigomo/Linux-notes/blob/main/images/a_keenet01_wg_info.png" width="300"></a>  
 </p>
-Where:  
+Where:
+
 01. kee01.net wg pricate key  
 
 02. kee01.net wgBridgeIp addresss  
