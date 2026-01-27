@@ -2,7 +2,11 @@ Hello.
 Our goal is to create a bridge between two LAN networks in which Keenetic devices will act as routers.
 We need third side server (VPS/VDS/Dedicated on any other). Third server OS will be Debian (I like Debian))).
 
-keenet01 [192.168.88.0/24] and keenet02 [192.168.99.0/24] is our LANs.
+| Network| IPAddr| WG keys | --- |
+|:--- |:--- |:--- |:--- |
+| **vps**| ---| ID registration, discovery, and direct connection setup. | 21115 (TCP), 21116 (TCP/UDP), 21118 (TCP) |
+| **kee01**| 192.168.88.0/24| Proxies traffic when direct connection fails. | 21117 (TCP), 21119 (TCP) |
+| **kee02**| 192.168.99.0/24| Proxies traffic when direct connection fails. | 21117 (TCP), 21119 (TCP) |
 
 01. First install and config Wireguard server on your VPS or VDS or another third side server.
 [Here is a detailed article](https://wiki.debian.org/WireGuard).
@@ -11,6 +15,7 @@ keenet01 [192.168.88.0/24] and keenet02 [192.168.99.0/24] is our LANs.
 apt update
 apt install wireguard
 ```
+Then generate
 02. Config wireguard interface. Below example of wg01 (/etc/wireguard/wg01.conf) interface:
 
 ```
@@ -48,5 +53,5 @@ wg show wg01
 First check is Wireguard component is unstalled or not.  
 Navigate to **[Management/System settings]** click on **[Component options]** and check if in section **[Network options]** checked (and installed) option **[WireGuard VPN]** . If not check it and install the component.  
 
-Navigate to  [Internet/Other Connections]
+Navigate to  [Internet/Other Connections]. In the section WireGuard click [Add connection].  And set it content as bellow:
 
