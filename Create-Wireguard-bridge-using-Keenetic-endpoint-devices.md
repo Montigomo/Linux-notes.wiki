@@ -71,12 +71,20 @@ Then add a route on kee01.net gateway. Navigate to **[Network rules/Routine]**, 
 Where:
 
 - 01 - kee01.net wg private key
-- 02 - kee01.net wgBridgeIp addresss
+- 02 - kee01.net wgBridgeIp address
 - 03 - wg01 vps interface public key  
 - 04 - wg01 endpoit ip:port   
 - 05 - wg01 bridge ip range (ip/mask)  
-- 06 - kee02.net ip range  (ip/mask) for routing through bridge.  
-- 07 - kee02.net ip for route.
+- 06 - kee02.net ip range  (ip/mask) for routing through bridge  
+- 07 - kee02.net ip for route
 
 
-#### 03. Config **kee01.net** gateway. 
+#### 04. Config **kee02.net** gateway. 
+Everything is the same as in point 03 exсept:
+- 01 - kee02.net wg private key - iMoAM9/P0WEb06FcfEJ61lhQMNwfGraROCOrsU4fKm8=
+- 02 - kee02.net wgBridgeIp address - 10.1.11.20/24
+- 03 - wg01 vps interface public key - the same
+- 04 - wg01 endpoit ip:port - the same   
+- 05 - wg01 bridge ip range (ip/mask) - the same   
+- 06 - kee01.net ip range  (ip/mask) for routing through bridge.  - 192.168.88.0/24
+- 07 - kee01.net ip for route - 192.168.88.0
