@@ -15,7 +15,11 @@ We need third side server (VPS/VDS/Dedicated on any other). Third server OS will
 apt update
 apt install wireguard
 ```
-Then generate
+Then generate keys for all endpoints:  
+```
+wg genkey | tee /dev/tty | wg pubkey
+```
+
 02. Config wireguard interface. Below example of wg01 (/etc/wireguard/wg01.conf) interface:
 
 ```
