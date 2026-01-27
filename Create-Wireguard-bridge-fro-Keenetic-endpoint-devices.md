@@ -46,7 +46,7 @@ wg show wg01
 
 03. Config keenet01 gateway. We will use web interface.  
 First check is Wireguard component is unstalled or not.  
-Navigate to **[Management/System settings]** click on **[Component options]** and check if in section **[Network options] **checked (and installed) option [WireGuard VPN]. If not check it and install that component.  
+Navigate to **[Management/System settings]** click on **[Component options]** and check if in section **[Network options]** checked (and installed) option **[WireGuard VPN]** . If not check it and install the component.  
 
-Navigate to  [Internet/Other Connectios]
+Navigate to  [Internet/Other Connections]
 
