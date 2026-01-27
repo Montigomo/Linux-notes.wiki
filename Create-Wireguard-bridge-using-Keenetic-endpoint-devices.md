@@ -4,9 +4,9 @@ We need third side server (VPS/VDS/Dedicated on any other). Third server OS will
 
 |Network|IPAddr|wgBridgeIP| WG keys (first line private, second public) |
 |:--- |:--- |:--- |:--- |
-| **wg01**| 133.133.133.133:62133|10.1.11.1| QKIznABRG3Det7+h1LvBPERCuhowz5lzbUBtCeA4t2U=  FxIm5XZqYpwsfwEhEHQAHmXdy3bc8iW2bhm3hpjslyI= |
-| **kee01.net**| 192.168.88.0/24|10.1.11.10| uICsaRKm+hHhdYewodZ2NrtMPaWq/lNVr4OKtC17Z2s=  i/wL3Cm7hpkQ+NlQW/spA1gcyvxkCwfU3Qv75tMj4gw=|
-| **kee02.net**| 192.168.99.0/24|10.1.11.20| iMoAM9/P0WEb06FcfEJ61lhQMNwfGraROCOrsU4fKm8=  ythr/gs5lL5A102rRoah/Zf+9BzrvQN0tp2FS6td6yY=|
+| **wg01**| 133.133.133.133:62133|10.1.21.1| QKIznABRG3Det7+h1LvBPERCuhowz5lzbUBtCeA4t2U=  FxIm5XZqYpwsfwEhEHQAHmXdy3bc8iW2bhm3hpjslyI= |
+| **kee01.net**| 192.168.88.0/24|10.1.21.10| uICsaRKm+hHhdYewodZ2NrtMPaWq/lNVr4OKtC17Z2s=  i/wL3Cm7hpkQ+NlQW/spA1gcyvxkCwfU3Qv75tMj4gw=|
+| **kee02.net**| 192.168.99.0/24|10.1.21.20| iMoAM9/P0WEb06FcfEJ61lhQMNwfGraROCOrsU4fKm8=  ythr/gs5lL5A102rRoah/Zf+9BzrvQN0tp2FS6td6yY=|
 
 ### 01. First install and config Wireguard server on your VPS or VDS or another third side server.  
 [Here is a detailed article](https://wiki.debian.org/WireGuard).
@@ -26,20 +26,20 @@ Below example of wg01 (/etc/wireguard/wg01.conf) interface:
 ```
 [Interface]
 PrivateKey = [wg01 interface private key]
-Address = 10.1.11.1/24
+Address = 10.1.21.1/24
 ListenPort = 63662
 SaveConfig = false
 
 [Peer]
 # keenet01.gateway
 PublicKey = xPyPfvXceD6Tz17EfPH6tg6TzHbCAz27IamUWYanEQY=
-AllowedIPs = 10.1.11.10/32
+AllowedIPs = 10.1.21.10/32
 AllowedIPs = 192.168.88.0/24
 
 [Peer]
 # keenet02.gateway
 PublicKey = lxIIcMtj/3KvcGiCtHTRMYsCDWIYzktmn8esuz4cuXg=
-AllowedIPs = 10.1.11.20/32
+AllowedIPs = 10.1.21.20/32
 AllowedIPs = 192.168.99.0/24
 
 ```
