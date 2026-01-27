@@ -8,7 +8,7 @@ We need third side server (VPS/VDS/Dedicated on any other). Third server OS will
 | **kee01.net**| 192.168.88.0/24|10.1.11.10| uICsaRKm+hHhdYewodZ2NrtMPaWq/lNVr4OKtC17Z2s=  i/wL3Cm7hpkQ+NlQW/spA1gcyvxkCwfU3Qv75tMj4gw=|
 | **kee02.net**| 192.168.99.0/24|10.1.11.20| iMoAM9/P0WEb06FcfEJ61lhQMNwfGraROCOrsU4fKm8=  ythr/gs5lL5A102rRoah/Zf+9BzrvQN0tp2FS6td6yY=|
 
-# 01. First install and config Wireguard server on your VPS or VDS or another third side server.  
+### 01. First install and config Wireguard server on your VPS or VDS or another third side server.  
 [Here is a detailed article](https://wiki.debian.org/WireGuard).
 
 ```
