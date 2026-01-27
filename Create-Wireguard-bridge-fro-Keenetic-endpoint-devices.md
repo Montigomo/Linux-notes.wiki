@@ -5,8 +5,8 @@ We need third side server (VPS/VDS/Dedicated on any other). Third server OS will
 | Network| IPAddr| WG keys (first line private, second public) |
 |:--- |:--- |:--- |
 | **wg01**| 133.133.133.133:62133| QKIznABRG3Det7+h1LvBPERCuhowz5lzbUBtCeA4t2U=  FxIm5XZqYpwsfwEhEHQAHmXdy3bc8iW2bhm3hpjslyI= |
-| **kee01**| 192.168.88.0/24| uICsaRKm+hHhdYewodZ2NrtMPaWq/lNVr4OKtC17Z2s=  i/wL3Cm7hpkQ+NlQW/spA1gcyvxkCwfU3Qv75tMj4gw=|
-| **kee02**| 192.168.99.0/24| iMoAM9/P0WEb06FcfEJ61lhQMNwfGraROCOrsU4fKm8=  ythr/gs5lL5A102rRoah/Zf+9BzrvQN0tp2FS6td6yY=|
+| **kee01.net**| 192.168.88.0/24| uICsaRKm+hHhdYewodZ2NrtMPaWq/lNVr4OKtC17Z2s=  i/wL3Cm7hpkQ+NlQW/spA1gcyvxkCwfU3Qv75tMj4gw=|
+| **kee02.net**| 192.168.99.0/24| iMoAM9/P0WEb06FcfEJ61lhQMNwfGraROCOrsU4fKm8=  ythr/gs5lL5A102rRoah/Zf+9BzrvQN0tp2FS6td6yY=|
 
 01. First install and config Wireguard server on your VPS or VDS or another third side server.
 [Here is a detailed article](https://wiki.debian.org/WireGuard).
