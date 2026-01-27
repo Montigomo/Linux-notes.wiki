@@ -47,6 +47,8 @@ AllowedIPs = 192.168.99.0/24
 Then start wg01 interface
 
 ```
+systemctl start wg-quick@wg01.service
+or
 systemctl restart wg-quick@wg01.service
 ```
 also you can view interface state:
