@@ -58,7 +58,9 @@ First check is Wireguard component is unstalled or not.
 Navigate to **[Management/System settings]** click on **[Component options]** and check if in section **[Network options]** checked (and installed) option **[WireGuard VPN]** . If not check it and install the component.  
 
 Navigate to  [Internet/Other Connections]. In the section WireGuard click [Add connection].  And set it content as bellow:
-<a href="https://github.com/Montigomo/Linux-notes/blob/main/images/a_keenet01_wg_info.png"><img src="https://github.com/Montigomo/Linux-notes/blob/main/images/a_keenet01_wg_info.png" width="300"></a>
+<p align="center">
+<a href="https://github.com/Montigomo/Linux-notes/blob/main/images/a_keenet01_wg_info.png"><img src="https://github.com/Montigomo/Linux-notes/blob/main/images/a_keenet01_wg_info.png" width="300"></a>  
+</p>
 Where:
 01. kee01.net wg pricate key
 02. kee01.net wgBridgeIp addresss
