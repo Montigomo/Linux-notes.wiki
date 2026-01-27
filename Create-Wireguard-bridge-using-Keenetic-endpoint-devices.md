@@ -63,8 +63,13 @@ Navigate to  [Internet/Other Connections]. In the section WireGuard click [Add c
 </p>
 Where:  
 01. kee01.net wg pricate key  
+
 02. kee01.net wgBridgeIp addresss  
+
 03. wg01 vps interface public key  
+
 04. wg01 endpoit ip:port   
+
 05. wg01 bridge ip range (ip/mask)  
+
 06. kee02.net ip range for routing through bridge.  
