@@ -4,7 +4,8 @@ We need third side server (VPS/VDS/Dedicated on any other). Third server OS will
 
 | Network| IPAddr| WG keys | --- |
 |:--- |:--- |:--- |:--- |
-| **vps**| ---| ID registration, discovery, and direct connection setup. | 21115 (TCP), 21116 (TCP/UDP), 21118 (TCP) |
+| **vps**| ---| QKIznABRG3Det7+h1LvBPERCuhowz5lzbUBtCeA4t2U=  
+FxIm5XZqYpwsfwEhEHQAHmXdy3bc8iW2bhm3hpjslyI= | 21115 (TCP), 21116 (TCP/UDP), 21118 (TCP) |
 | **kee01**| 192.168.88.0/24| Proxies traffic when direct connection fails. | 21117 (TCP), 21119 (TCP) |
 | **kee02**| 192.168.99.0/24| Proxies traffic when direct connection fails. | 21117 (TCP), 21119 (TCP) |
 
