@@ -59,4 +59,10 @@ Navigate to **[Management/System settings]** click on **[Component options]** an
 
 Navigate to  [Internet/Other Connections]. In the section WireGuard click [Add connection].  And set it content as bellow:
 <a href="https://github.com/Montigomo/Linux-notes/blob/main/images/a_keenet01_wg_info.png"><img src="https://github.com/Montigomo/Linux-notes/blob/main/images/a_keenet01_wg_info.png" width="300"></a>
-
+Where:
+01. kee01.net wg pricate key
+02. kee01.net wgBridgeIp addresss
+03. wg01 vps interface public key
+04. wg01 endpoit ip:port 
+05. wg01 bridge ip range (ip/mask)
+06. kee02.net ip range for routing through bridge.
