@@ -64,7 +64,7 @@ Navigate to  **[Internet/Other Connections]**. In the section WireGuard click **
 </p>
 
 
-Then add a route on kee01.net gateway. and press [Save]
+Then add a route on kee01.net gateway. Navigate to **[Network rules/Routine]**, press **[Create route]** fill values as bellow and then press **[Save]**
 <p align="center">
 <a href="https://github.com/Montigomo/Linux-notes/blob/main/images/a_keenet01_route.png"><img src="https://github.com/Montigomo/Linux-notes/blob/main/images/a_keenet01_route.png" width="300"></a>  
 </p>
