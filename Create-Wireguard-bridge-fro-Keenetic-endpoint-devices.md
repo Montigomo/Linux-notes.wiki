@@ -53,7 +53,7 @@ also you can view interface state:
 wg show wg01
 ```
 
-03. Config keenet01 gateway. We will use web interface.  
+03. Config kee01.net gateway. We will use web interface.  
 First check is Wireguard component is unstalled or not.  
 Navigate to **[Management/System settings]** click on **[Component options]** and check if in section **[Network options]** checked (and installed) option **[WireGuard VPN]** . If not check it and install the component.  
 
