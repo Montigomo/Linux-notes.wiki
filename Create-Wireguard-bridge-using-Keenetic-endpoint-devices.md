@@ -52,13 +52,13 @@ SaveConfig = false
 
 [Peer]
 # keenet01.gateway
-PublicKey = xPyPfvXceD6Tz17EfPH6tg6TzHbCAz27IamUWYanEQY=
+PublicKey = [keenet01 interface public key]
 AllowedIPs = 10.1.21.10/32
 AllowedIPs = 192.168.88.0/24
 
 [Peer]
 # keenet02.gateway
-PublicKey = lxIIcMtj/3KvcGiCtHTRMYsCDWIYzktmn8esuz4cuXg=
+PublicKey = [keenet02 interface public key]
 AllowedIPs = 10.1.21.20/32
 AllowedIPs = 192.168.99.0/24
 
