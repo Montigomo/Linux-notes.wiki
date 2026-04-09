@@ -10,7 +10,7 @@
 6. Жмем <span style="vertical-align: middle;"><img src="https://raw.githubusercontent.com/Montigomo/Linux-notes/refs/heads/main/images/image.svg" width="20"></span> (содержимое будет скопировано в буфер обмена)
 
 ### Ввод параметров подключения (outbound).  
-1. Открыть панель управления. Выбрать "04_outbound"
+1. Открыть панель управления XKeenUI (http://192.168.1.1:1000/). Выбрать "04_outbound"
 2. В поле редактирования выделяем все, удаляем и вставляем новую конфигурацию.
 3. Жмем "Сохранить"
 
