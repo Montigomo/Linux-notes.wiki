@@ -7,7 +7,7 @@
 3. Взводим переключатель "Полная конфигурация"
 4. Жмем "Сгенерировать"
 5. Если все прошло без ошибок, откроется окно с параметрами подключения в формате json.
-6. Жмем <img src="/images/copy.svg" width="30">
+6. Жмем <img src="https://raw.githubusercontent.com/Montigomo/Linux-notes/refs/heads/main/images/image.svg" width="30">
 
 Ввод параметров подключения (outbound).  
 1. Открыть панель управления. Выбрать "04_outbound"
